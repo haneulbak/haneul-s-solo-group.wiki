@@ -1,12 +1,12 @@
 Welcome to the haneul-s-solo-group wiki!
 
-Moodboards:
+Moodboard:
 
-[Moodboard](/Users/haneulbak/Documents/GitHub/moodboard.png)
+![MoodBoard](https://github.com/haneulbak/code2/blob/master/Data%20Project/moodboard.png)
 
-Toolsets:
+Toolset:
 
-/Users/haneulbak/Documents/GitHub/Screen Shot 2019-04-01 at 3.15.33 PM.png
+![ToolSet](https://github.com/haneulbak/code2/blob/master/Data%20Project/Screen%20Shot%202019-04-01%20at%203.15.33%20PM.png)
 
 References:
 
