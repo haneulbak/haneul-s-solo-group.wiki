@@ -1,5 +1,13 @@
 Welcome to the haneul-s-solo-group wiki!
 
+Moodboards:
+
+/Users/haneulbak/Documents/GitHub/moodboard.png
+
+Toolsets:
+
+/Users/haneulbak/Documents/GitHub/Screen Shot 2019-04-01 at 3.15.33 PM.png
+
 References:
 
 [DC Nightclub Locations](http://opendata.dc.gov/datasets/4589d3e500404dc5a648dcdf3bc2732e_29?geometry=-77.175%2C38.864%2C-76.81%2C38.958)
