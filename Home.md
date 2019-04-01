@@ -2,7 +2,7 @@ Welcome to the haneul-s-solo-group wiki!
 
 Moodboards:
 
-/Users/haneulbak/Documents/GitHub/moodboard.png
+[Moodboard](/Users/haneulbak/Documents/GitHub/moodboard.png)
 
 Toolsets:
 
